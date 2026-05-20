@@ -1,0 +1,54 @@
+### Criar um livro
+POST http://localhost:3000/livros
+Content-Type: application/json
+
+{
+  "titulo": "Jogos Vorazes",
+  "autor": "Suzanne Collins",
+  "anoPublicacao": "2008"
+}
+
+###
+
+### Listar todos os livros 
+GET http://localhost:3000/livros
+Accept: application/json
+
+###
+
+### Buscar livro por ID
+GET http://localhost:3000/livros/2
+Accept: application/json
+
+###
+
+### Atualizar livro
+PUT http://localhost:3000/livros/7
+Content-Type: application/json
+
+{
+  "titulo": "Jogo Vorazes",
+  "autor": "Suzanne Collins",
+  "anoPublicacao": "2008"
+}
+
+###
+
+### Deletar aluno
+DELETE http://localhost:3000/livros/4
+
+// --------------------------------------------------------------//
+
+### Teste de Login - Sucesso
+ 
+### Deve retornar sucess: true se o usuário estiver no banco 
+POST http://localhost:3000/autenticacao/login 
+Content-Type: application/json 
+
+{
+  "email": "diego@teste.com",
+  "password": "1234"
+
+}
+
+// --------------------------------------------------------------//

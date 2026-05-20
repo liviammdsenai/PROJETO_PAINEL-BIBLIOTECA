@@ -1,0 +1,27 @@
+### Criar um usuario
+POST http://localhost:3000/usuarios
+Content-Type: application/json
+
+{
+  "email": "marlon@gmail.com.br",
+  "senha": "12345"
+}
+
+
+### Listar todos os usuarios
+GET http://localhost:3000/usuarios
+Accept: application/json
+
+
+### Atualizar usuario
+PUT http://localhost:3000/usuarios/2
+Content-Type: application/json
+
+{
+  "email": "marlon@teste.com",
+  "senha": "1234"
+}
+
+
+### Deletar usuario
+DELETE http://localhost:3000/usuarios/7
